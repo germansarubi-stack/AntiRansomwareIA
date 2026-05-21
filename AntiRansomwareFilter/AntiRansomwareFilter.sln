@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "AntiRansomwareFilter", "AntiRansomwareFilter\AntiRansomwareFilter.vcxproj", "{B4F44F61-7CBF-1C7E-51EB-EDC359FE1BF5}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "AntiRansomwareApp", "AntiRansomwareApp\AntiRansomwareApp.vcxproj", "{EAA9220D-4743-47AA-AF73-08BC4D83EFEB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "RansomwareSim", "RansomwareSim\RansomwareSim.vcxproj", "{A26B49F2-DD3F-42E2-8ED6-F9E0831D6F1A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM64 = Debug|ARM64
+		Debug|x64 = Debug|x64
+		Release|ARM64 = Release|ARM64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4F44F61-7CBF-1C7E-51EB-EDC359FE1BF5}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{B4F44F61-7CBF-1C7E-51EB-EDC359FE1BF5}.Debug|ARM64.Build.0 = Debug|ARM64
+		{B4F44F61-7CBF-1C7E-51EB-EDC359FE1BF5}.Debug|ARM64.Deploy.0 = Debug|ARM64
+		{B4F44F61-7CBF-1C7E-51EB-EDC359FE1BF5}.Debug|x64.ActiveCfg = Debug|x64
+		{B4F44F61-7CBF-1C7E-51EB-EDC359FE1BF5}.Debug|x64.Build.0 = Debug|x64
+		{B4F44F61-7CBF-1C7E-51EB-EDC359FE1BF5}.Debug|x64.Deploy.0 = Debug|x64
+		{B4F44F61-7CBF-1C7E-51EB-EDC359FE1BF5}.Release|ARM64.ActiveCfg = Release|ARM64
+		{B4F44F61-7CBF-1C7E-51EB-EDC359FE1BF5}.Release|ARM64.Build.0 = Release|ARM64
+		{B4F44F61-7CBF-1C7E-51EB-EDC359FE1BF5}.Release|ARM64.Deploy.0 = Release|ARM64
+		{B4F44F61-7CBF-1C7E-51EB-EDC359FE1BF5}.Release|x64.ActiveCfg = Release|x64
+		{B4F44F61-7CBF-1C7E-51EB-EDC359FE1BF5}.Release|x64.Build.0 = Release|x64
+		{B4F44F61-7CBF-1C7E-51EB-EDC359FE1BF5}.Release|x64.Deploy.0 = Release|x64
+		{EAA9220D-4743-47AA-AF73-08BC4D83EFEB}.Debug|ARM64.ActiveCfg = Debug|x64
+		{EAA9220D-4743-47AA-AF73-08BC4D83EFEB}.Debug|ARM64.Build.0 = Debug|x64
+		{EAA9220D-4743-47AA-AF73-08BC4D83EFEB}.Debug|x64.ActiveCfg = Debug|x64
+		{EAA9220D-4743-47AA-AF73-08BC4D83EFEB}.Debug|x64.Build.0 = Debug|x64
+		{EAA9220D-4743-47AA-AF73-08BC4D83EFEB}.Release|ARM64.ActiveCfg = Release|x64
+		{EAA9220D-4743-47AA-AF73-08BC4D83EFEB}.Release|ARM64.Build.0 = Release|x64
+		{EAA9220D-4743-47AA-AF73-08BC4D83EFEB}.Release|x64.ActiveCfg = Release|x64
+		{EAA9220D-4743-47AA-AF73-08BC4D83EFEB}.Release|x64.Build.0 = Release|x64
+		{A26B49F2-DD3F-42E2-8ED6-F9E0831D6F1A}.Debug|ARM64.ActiveCfg = Debug|x64
+		{A26B49F2-DD3F-42E2-8ED6-F9E0831D6F1A}.Debug|ARM64.Build.0 = Debug|x64
+		{A26B49F2-DD3F-42E2-8ED6-F9E0831D6F1A}.Debug|x64.ActiveCfg = Debug|x64
+		{A26B49F2-DD3F-42E2-8ED6-F9E0831D6F1A}.Debug|x64.Build.0 = Debug|x64
+		{A26B49F2-DD3F-42E2-8ED6-F9E0831D6F1A}.Release|ARM64.ActiveCfg = Release|x64
+		{A26B49F2-DD3F-42E2-8ED6-F9E0831D6F1A}.Release|ARM64.Build.0 = Release|x64
+		{A26B49F2-DD3F-42E2-8ED6-F9E0831D6F1A}.Release|x64.ActiveCfg = Release|x64
+		{A26B49F2-DD3F-42E2-8ED6-F9E0831D6F1A}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {00151E29-BCE7-4AE1-9AFF-75076160EE92}
+	EndGlobalSection
+EndGlobal
